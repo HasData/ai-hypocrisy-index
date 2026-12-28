@@ -1,5 +1,9 @@
 # The AI Hypocrisy Index (Dataset)
 
+Published by HasData, the company behind the [Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=ai-hypocrisy-index).
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=ai-hypocrisy-index) | [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=ai-hypocrisy-index)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23499320.svg)](https://doi.org/10.5281/zenodo.23499320)
 
 ![HasData, the web scraping API company behind this study](banner.png)
