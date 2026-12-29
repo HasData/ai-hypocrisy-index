@@ -175,6 +175,8 @@ Every GitHub release of this repository is also archived on Zenodo, for work tha
 
 The data comes from publicly available Terms of Service, Privacy Policies and `robots.txt` files, collected for research. It records what companies write in their own documents. Whether a court would enforce any of it is a separate question, and nothing in this repository is legal advice. [Is Web Scraping Legal?](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=ai-hypocrisy-index&utm_content=ai-hypocrisy-index-readme) covers how we think about the question.
 
+This dataset is published by the HasData team. HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=ai-hypocrisy-index&utm_content=ai-hypocrisy-index-readme-link) under one key.
+
 ## More Resources
 
 - [The AI Hypocrisy Index](https://hasdata.com/blog/ai-hypocrisy-index?utm_source=github&utm_medium=syndication&utm_campaign=ai-hypocrisy-index&utm_content=ai-hypocrisy-index-readme), the study this data belongs to
